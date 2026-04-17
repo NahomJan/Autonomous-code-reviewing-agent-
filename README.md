@@ -9,7 +9,7 @@
 
 **Step 1 — Install Python dependencies**
 ```bash
-
+pip install -r requirements.txt
 ```
 
 **Step 2 — Start the server**
